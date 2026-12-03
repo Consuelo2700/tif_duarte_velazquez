@@ -21,13 +21,13 @@ Antes de ejecutar el proyecto, es necesario tener instalados:
 Clonar el repositorio desde GitHub:
 
 ```bash
-git clone https://github.com/Consuelo2700/tif_programacion2.git
+git clone https://github.com/Consuelo2700/tif_duarte_velazquez.git
 ```
 
 Ingresar a la carpeta del proyecto:
 
 ```bash
-cd tif_programacion2
+cd tif_duarte_velazquez
 ```
 
 ### 2. Crear un entorno virtual
